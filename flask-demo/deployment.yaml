@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: flask-demo
-        image: ghcr.io/georgeandre13/flask-demo:jenkins-3-d62b485
+        image: ghcr.io/georgeandre13/flask-demo:jenkins-4-5185822
         ports:
         - containerPort: 5000
         readinessProbe:
